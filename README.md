@@ -16,14 +16,6 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# AdGuard Premium on Windows — setup & troubleshooting
-
-**AdGuard-Troubleshooting**
-
-Notes for users who need AdGuard Premium running on Windows — especially when adguard setup fails, updates break, or the app won't start.
-
----
-
 ## Get AdGuard Premium on Windows
 
 Use the link below for the Windows package referenced in this guide.
